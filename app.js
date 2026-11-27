@@ -90,7 +90,7 @@
           <div class="card-body">
             <span class="card-brand">${esc(p.brandLabel)}</span>
             <h3 class="card-name">${esc(p.name)}</h3>
-            <span class="card-origin">${esc(p.origin)}</span>
+            <div class="card-meta">${p.size ? `<span class="size">${esc(p.size)}</span>` : ""}<span class="card-origin">${esc(p.origin)}</span></div>
             <div class="card-foot">${priceHtml(p)}<span class="ctl">${controls(p)}</span></div>
           </div>
         </article>`).join("")
@@ -126,7 +126,7 @@
           ${media(p)}
           <div>
             <div class="line-name">${esc(p.name)}</div>
-            <div class="line-meta">${esc(p.brandLabel)} · ${hasPrice(p) ? money.format(p.price) + " c/u" : "Precio a confirmar"}</div>
+            <div class="line-meta">${esc(p.brandLabel)}${p.size ? ` · ${esc(p.size)}` : ""} ·${hasPrice(p) ? money.format(p.price) + " c/u" : "Precio a confirmar"}</div>
           </div>
           <div class="line-right">
             <div class="qty"><button data-dec="${esc(p.code)}" aria-label="Quitar uno">−</button><span>${qty}</span><button data-inc="${esc(p.code)}" aria-label="Agregar uno">+</button></div>

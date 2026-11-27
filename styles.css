@@ -151,6 +151,11 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .card-body { padding: 18px 18px 20px; display: flex; flex-direction: column; flex: 1; }
 .card-brand { font-size: 10.5px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
 .card-name { margin: 6px 0 4px; font-size: 15px; font-weight: 500; line-height: 1.35; }
+.card-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.size {
+  font-size: 11.5px; font-weight: 500; color: var(--ink-2);
+  border: 1px solid var(--line); border-radius: 999px; padding: 2px 9px; white-space: nowrap;
+}
 .card-origin { font-size: 12px; color: var(--ink-3); }
 .card-foot { margin-top: auto; padding-top: 16px; display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .price { font-size: 16px; font-weight: 600; letter-spacing: -.01em; }
